@@ -689,7 +689,7 @@ PlayerSettings:
   webEnableSubmoduleStrippingCompatibility: 0
   webProgressiveAssetLoading: 0
   scriptingDefineSymbols:
-    Standalone: UNITY_ASTOOLS_EXPERIMENTAL;APP_UI_EDITOR_ONLY
+    Standalone: UNITY_ASTOOLS_EXPERIMENTAL;APP_UI_EDITOR_ONLY;SENTIS_ANALYTICS_ENABLED
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend: {}
