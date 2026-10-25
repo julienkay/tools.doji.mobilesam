@@ -8,7 +8,7 @@ namespace Doji.AI.Segmentation {
         /// <summary>
         /// The package whose hf-hub-manifest.json selects the model files.
         /// </summary>
-        internal const string PackageId = "com.doji.mobilesam";
+        internal const string PackageId = "tools.doji.mobilesam";
 
         /// <summary>
         /// The Hugging Face repository that contains the MobileSAM ONNX exports.

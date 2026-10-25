@@ -9,7 +9,7 @@ namespace Doji.AI.Segmentation.Editor.Tests
     /// </summary>
     public sealed class ModelFilesTests
     {
-        const string ManifestPath = "Packages/com.doji.mobilesam/hf-hub-manifest.json";
+        const string ManifestPath = "Packages/tools.doji.mobilesam/hf-hub-manifest.json";
 
         [System.Serializable]
         class Manifest
@@ -47,7 +47,7 @@ namespace Doji.AI.Segmentation.Editor.Tests
         [Test]
         public void ModelFiles_UsesThePackageId()
         {
-            Assert.That(ModelFiles.PackageId, Is.EqualTo("com.doji.mobilesam"));
+            Assert.That(ModelFiles.PackageId, Is.EqualTo("tools.doji.mobilesam"));
         }
     }
 }

@@ -6,7 +6,7 @@
           "files": [
             "**/*.cs"
           ],
-          "src": "../com.doji.mobilesam"
+          "src": "../tools.doji.mobilesam"
         }
       ],
       "dest": "api",

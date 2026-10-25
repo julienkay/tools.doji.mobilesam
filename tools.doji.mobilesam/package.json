@@ -1,5 +1,5 @@
 {
-  "name": "com.doji.mobilesam",
+  "name": "tools.doji.mobilesam",
   "version": "2.0.0",
   "displayName": "MobileSAM",
   "description": "Fast Segmentation with Unity Sentis using MobileSAM",
@@ -13,7 +13,7 @@
     "email": "support@doji-tech.com",
     "url": "https://www.doji-tech.com/"
   },
-  "documentationUrl": "https://docs.doji-tech.com/com.doji.mobilesam/",
+  "documentationUrl": "https://docs.doji-tech.com/tools.doji.mobilesam/",
   "samples": [
     {
       "displayName": "Shared Sample Assets (Required)",

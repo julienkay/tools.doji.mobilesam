@@ -6,5 +6,5 @@ Fast Segmentation with Unity Sentis using [MobileSAM]
 
 For usage guides please refer to the [documentation].
 
-[documentation]: https://docs.doji-tech.com/com.doji.mobilesam/
+[documentation]: https://docs.doji-tech.com/tools.doji.mobilesam/
 [MobileSAM]: https://github.com/ChaoningZhang/MobileSAM/

@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "com.doji.mobilesam": {
-      "version": "file:../../../com.doji.mobilesam",
+    "tools.doji.mobilesam": {
+      "version": "file:../../../tools.doji.mobilesam",
       "depth": 0,
       "source": "local",
       "dependencies": {

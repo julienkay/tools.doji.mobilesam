@@ -18,5 +18,5 @@ Please refer to the [Documentation] for usage guides.
 [^1]: [Chaoning Zhang and Dongshen Han and Yu Qiao and Jung Uk Kim and Sung-Ho Bae and Seungkyu Lee and Choong Seon Hong: Faster Segment Anything: Towards Lightweight SAM for Mobile Applications. arXiv preprint arXiv:2306.14289, 2023](https://github.com/ChaoningZhang/MobileSAM)
 
 [Asset Store]: https://assetstore.unity.com/packages/tools/ai-ml-integration/mobilesam-image-segmentation-270530?aid=1101l3w5RJ&pubref=gh
-[OpenUPM]: https://openupm.com/packages/com.doji.mobilesam
-[Documentation]: https://docs.doji-tech.com/com.doji.mobilesam
+[OpenUPM]: https://openupm.com/packages/tools.doji.mobilesam
+[Documentation]: https://docs.doji-tech.com/tools.doji.mobilesam

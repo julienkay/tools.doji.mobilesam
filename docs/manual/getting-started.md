@@ -18,9 +18,9 @@ add a new scoped registry:
 
 `Name: Doji`
 `URL: https://package.openupm.com`
-`Scope(s): com.doji, tools.doji`
+`Scope(s): tools.doji`
 
-In the Package Manager install `com.doji.mobilesam` either by name or select it in the list under `Package Manager -> My Registries`
+In the Package Manager install `tools.doji.mobilesam` either by name or select it in the list under `Package Manager -> My Registries`
 
 MobileSAM requires Unity 6000.3 or later. Package Manager also installs Sentis and AI Model Hub (`tools.doji.hf-hub`).
 
