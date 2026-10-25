@@ -22,7 +22,7 @@ add a new scoped registry:
 
 In the Package Manager install `tools.doji.mobilesam` either by name or select it in the list under `Package Manager -> My Registries`
 
-MobileSAM requires Unity 6000.3 or later. Package Manager also installs Sentis and AI Model Hub (`tools.doji.hf-hub`).
+MobileSAM requires Unity 6000.3 or later. Package Manager also installs Sentis and AI Model Hub (`tools.doji.model-hub`).
 
 ## Get the Models
 
@@ -33,7 +33,7 @@ The package does not contain model files. It loads the encoder and decoder from 
 2. Select `julienkay/sentis-MobileSAM` and click **Download & Import**.
 
 Builds bundle the imported models by default. To download them in the player instead, see the
-[AI Model Hub manual](https://docs.doji-tech.com/tools.doji.hf-hub/manual/getting-started-project-users.html). A player that downloads ONNX models also needs the ONNX Model Loader
+[AI Model Hub manual](https://docs.doji-tech.com/tools.doji.model-hub/manual/getting-started-project-users.html). A player that downloads ONNX models also needs the ONNX Model Loader
 package (`tools.doji.onnx-model-loader`) to convert them.
 
 ## Basic Setup

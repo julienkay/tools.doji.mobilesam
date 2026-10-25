@@ -21,7 +21,7 @@ namespace Doji.AI.Segmentation.Samples {
         private List<GameObject> _pointUIElements = new List<GameObject>();
 
         public async void Start () {
-            // Loads the models from HF Hub; models that are downloaded at runtime are fetched first.
+            // Loads the models from AI Model Hub; models that are downloaded at runtime are fetched first.
             var predictor = await MobileSAM.CreateAsync();
             if (this == null) {
                 predictor.Dispose();

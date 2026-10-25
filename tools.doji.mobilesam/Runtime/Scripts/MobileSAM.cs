@@ -74,7 +74,7 @@ namespace Doji.AI.Segmentation {
         /// Initializes a new instance of a mask predictor and loads the models without waiting.
         /// </summary>
         /// <remarks>
-        /// The models come from HF Hub (<c>tools.doji.hf-hub</c>). Loading without waiting works in the Editor and
+        /// The models come from AI Model Hub (<c>tools.doji.model-hub</c>). Loading without waiting works in the Editor and
         /// for bundled models on Windows, macOS, Linux and iOS. On Android and the Web, or when the models are
         /// downloaded at runtime, use <see cref="CreateAsync"/>.
         /// </remarks>
@@ -98,7 +98,7 @@ namespace Doji.AI.Segmentation {
         }
 
         /// <summary>
-        /// Loads the models from HF Hub and creates a mask predictor. Works on every platform, and for
+        /// Loads the models from AI Model Hub and creates a mask predictor. Works on every platform, and for
         /// bundled and downloaded models. Downloaded models are fetched on first use.
         /// </summary>
         /// <param name="backend">The backend to run the models with.</param>

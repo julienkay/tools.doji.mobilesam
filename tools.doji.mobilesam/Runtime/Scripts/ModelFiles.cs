@@ -1,12 +1,12 @@
 namespace Doji.AI.Segmentation {
 
     /// <summary>
-    /// Where HF Hub finds the MobileSAM models.
+    /// Where AI Model Hub finds the MobileSAM models.
     /// </summary>
     internal static class ModelFiles {
 
         /// <summary>
-        /// The package whose hf-hub-manifest.json selects the model files.
+        /// The package whose model-hub-manifest.json selects the model files.
         /// </summary>
         internal const string PackageId = "tools.doji.mobilesam";
 

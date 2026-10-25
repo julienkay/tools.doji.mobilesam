@@ -5,11 +5,11 @@ using UnityEngine;
 namespace Doji.AI.Segmentation.Editor.Tests
 {
     /// <summary>
-    /// The paths the code loads must be the ones hf-hub-manifest.json selects, or loading fails at runtime.
+    /// The paths the code loads must be the ones model-hub-manifest.json selects, or loading fails at runtime.
     /// </summary>
     public sealed class ModelFilesTests
     {
-        const string ManifestPath = "Packages/tools.doji.mobilesam/hf-hub-manifest.json";
+        const string ManifestPath = "Packages/tools.doji.mobilesam/model-hub-manifest.json";
 
         [System.Serializable]
         class Manifest
