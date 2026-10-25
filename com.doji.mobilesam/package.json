@@ -2,7 +2,7 @@
   "name": "com.doji.mobilesam",
   "version": "2.0.0",
   "displayName": "MobileSAM",
-  "description": "Fast Segmentation with Unity Inference Engine using MobileSAM",
+  "description": "Fast Segmentation with Unity Sentis using MobileSAM",
   "unity": "6000.3",
   "dependencies": {
     "tools.doji.hf-hub": "1.0.0",

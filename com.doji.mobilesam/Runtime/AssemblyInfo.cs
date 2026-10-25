@@ -2,7 +2,7 @@ using System.Reflection;
 using System.Runtime.CompilerServices;
 
 [assembly: AssemblyTitle("Doji.MobileSAM")]
-[assembly: AssemblyDescription("Fast Segmentation with Unity Inference Engine using MobileSAM")]
+[assembly: AssemblyDescription("Fast Segmentation with Unity Sentis using MobileSAM")]
 [assembly: AssemblyCompany("Doji Technologies")]
 [assembly: AssemblyProduct("Doji.MobileSAM")]
 [assembly: AssemblyCopyright("Copyright (c) Julien Kipp 2024-2026")]

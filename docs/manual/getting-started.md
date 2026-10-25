@@ -22,7 +22,7 @@ add a new scoped registry:
 
 In the Package Manager install `com.doji.mobilesam` either by name or select it in the list under `Package Manager -> My Registries`
 
-MobileSAM requires Unity 6000.3 or later. Package Manager also installs Inference Engine and AI Model Hub (`tools.doji.hf-hub`).
+MobileSAM requires Unity 6000.3 or later. Package Manager also installs Sentis and AI Model Hub (`tools.doji.hf-hub`).
 
 ## Get the Models
 

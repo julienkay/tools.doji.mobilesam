@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Changed
 
 - Models come from the Hugging Face repository `julienkay/sentis-MobileSAM` through AI Model Hub (`tools.doji.hf-hub`). The package no longer contains model files. Include the models in `Window > AI Model Hub`.
-- Requires Unity 6000.3 or later. Uses Inference Engine 2.6.1 (`com.unity.ai.inference`) instead of Sentis 2.1.
+- Requires Unity 6000.3 or later. Uses Sentis 2.6.1 (`com.unity.ai.inference`) instead of Sentis 2.1 (`com.unity.sentis`).
 - `Encoder` and `Decoder` are the loaded models. Changing `Backend` reuses them instead of loading them again.
 
 ### Added
