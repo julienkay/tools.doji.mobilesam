@@ -23,6 +23,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 - `Dispose` no longer throws when no image was set.
 - The mask RenderTexture is created with random write enabled.
+- The basic sample works when `Active Input Handling` is set to `Input System Package (New)`. It used to throw `InvalidOperationException` every frame.
 
 ## [1.0.1] - 2024-10-07
 

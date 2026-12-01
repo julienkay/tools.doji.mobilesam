@@ -20,6 +20,10 @@ namespace Doji.AI.Segmentation.Samples {
         
         private List<GameObject> _pointUIElements = new List<GameObject>();
 
+        private void Awake() {
+            SampleInput.UseMatchingUIInputModule();
+        }
+
         public async void Start () {
             // Loads the models from AI Model Hub; models that are downloaded at runtime are fetched first.
             var predictor = await MobileSAM.CreateAsync();
@@ -88,7 +92,7 @@ namespace Doji.AI.Segmentation.Samples {
         }
 
         private void Update() {
-            if (Input.GetKeyDown(KeyCode.Escape)) {
+            if (SampleInput.EscapePressed()) {
                 DeleteAllPoints();
             }
         }
