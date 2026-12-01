@@ -1,22 +1,52 @@
-<a href="https://www.doji-tech.com/">
-  <img src="https://www.doji-tech.com/assets/favicon.ico" alt="doji logo" title="Doji" align="right" height="70" />
-</a>
-
 # MobileSAM
-Fast Segmentation with Unity Sentis using [MobileSAM](https://github.com/ChaoningZhang/MobileSAM)[^1] models.
 
-[Asset Store] · [OpenUPM] · [Documentation]
+Segment any object in Unity with [MobileSAM](https://github.com/ChaoningZhang/MobileSAM): point at it, and get its mask. On-device with Unity Inference Engine.
+
+[Asset Store](https://assetstore.unity.com/packages/tools/ai-ml-integration/mobilesam-image-segmentation-270530?aid=1101l3w5RJ&pubref=gh) · [OpenUPM](https://openupm.com/packages/tools.doji.mobilesam/) · [Documentation](https://docs.doji-tech.com/tools.doji.mobilesam/) · [Changelog](tools.doji.mobilesam/CHANGELOG.md) · [More packages](https://www.doji-tech.com/)
 
 https://github.com/user-attachments/assets/b746ae6d-f7e2-4483-904a-74f9a6f49fb9
 
+<sub>The Basic Sample: a left click adds a point on the object, a right click a point on the background.</sub>
+
+## Installation
+
+<details>
+<summary>Install from OpenUPM</summary>
+
+1. In **Edit > Project Settings > Package Manager**, add a scoped registry:
+   - Name: `OpenUPM`
+   - URL: `https://package.openupm.com`
+   - Scope: `tools.doji`
+2. In **Window > Package Manager**, open **My Registries** and install **MobileSAM**.
+
+Or, with the [OpenUPM CLI](https://openupm.com/docs/getting-started-cli.html): `openupm add tools.doji.mobilesam`
+
+</details>
+
 ## Usage
 
-Please refer to the [Documentation] for usage guides.
+```csharp
+using Doji.AI.Segmentation;
 
-## References
+var sam = await MobileSAM.CreateAsync();
+sam.SetImage(texture);
+sam.Predict(new[] { 320f, 240f }, new[] { 1f });   // one point on the object, in pixels
+RenderTexture mask = sam.Result;
+```
 
-[^1]: [Chaoning Zhang and Dongshen Han and Yu Qiao and Jung Uk Kim and Sung-Ho Bae and Seungkyu Lee and Choong Seon Hong: Faster Segment Anything: Towards Lightweight SAM for Mobile Applications. arXiv preprint arXiv:2306.14289, 2023](https://github.com/ChaoningZhang/MobileSAM)
+`SetImage` encodes the image once. Each `Predict` then runs only the small mask decoder, so new points give a new mask right away. Label a point 1 for the object or 0 for the background. Box and mask prompts aren't supported yet.
 
-[Asset Store]: https://assetstore.unity.com/packages/tools/ai-ml-integration/mobilesam-image-segmentation-270530?aid=1101l3w5RJ&pubref=gh
-[OpenUPM]: https://openupm.com/packages/tools.doji.mobilesam
-[Documentation]: https://docs.doji-tech.com/tools.doji.mobilesam
+[AI Model Hub](https://github.com/julienkay/tools.doji.model-hub) downloads the encoder and decoder from [julienkay/sentis-MobileSAM](https://huggingface.co/julienkay/sentis-MobileSAM) the first time. See [Getting started](docs/manual/getting-started.md).
+
+## Development
+
+Open `projects/MobileSAM` in Unity to work on the package and run its EditMode tests.
+
+## Acknowledgements
+
+- [MobileSAM](https://github.com/ChaoningZhang/MobileSAM) by Chaoning Zhang, Dongshen Han, Yu Qiao, Jung Uk Kim, Sung-Ho Bae, Seungkyu Lee and Choong Seon Hong: *Faster Segment Anything: Towards Lightweight SAM for Mobile Applications*, 2023.
+- [Segment Anything](https://github.com/facebookresearch/segment-anything) by Meta AI, which MobileSAM distills.
+
+---
+
+<sub>Made by [Doji Technologies](https://www.doji-tech.com/)</sub>
